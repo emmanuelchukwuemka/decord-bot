@@ -1,0 +1,36 @@
+
+1. Start Hardhat Node
+
+Open a terminal in c:\Users\user\Desktop\smart and run:
+
+This starts a local Ethereum network.
+
+2. Deploy the Contract
+
+Open another terminal in the same directory and run:
+
+After deployment, the script will print something like:
+
+Copy this contract address.
+
+3. Update Bot Script
+
+In bot/checkConnection.js, replace:
+
+with your actual contract address, e.g.:
+
+4. Run the Bot
+
+In the same directory, run:
+
+If connected, you’ll see:
+
+(or whatever value is stored).
+
+Summary:
+
+Start Hardhat node
+Deploy contract and copy address
+Paste address in bot script
+Run bot script to check connection
+Let me know if you need help with any specific step!

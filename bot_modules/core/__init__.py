@@ -1,0 +1,1 @@
+"""Core bot components - configuration and blockchain utilities"""
