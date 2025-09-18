@@ -83,7 +83,7 @@ smart/
 4. **Configure environment variables**
    ```bash
    cp .env.example .env
-   # Edit .env with your configuration
+   # Edit .env with your configuration - see docs/ENVIRONMENT_SETUP.md for detailed guide
    ```
 
 5. **Deploy smart contracts (for development)**
@@ -132,6 +132,7 @@ python tests/final_integration_test.py
 
 ## 📚 Documentation
 
+- [Environment Setup](docs/ENVIRONMENT_SETUP.md) - **Complete .env configuration guide**
 - [Project Structure](docs/PROJECT_STRUCTURE.md) - Detailed project organization
 - [API Documentation](docs/API.md) - Command and function reference
 - [Setup Guide](docs/SETUP.md) - Detailed setup instructions
